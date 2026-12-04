@@ -4,7 +4,7 @@
 
 ## 一、价格对比
 
-DMIT 最便宜的是 **10USD/月**，需要的话可以通过 [低价DMIT服务器入口](https://www.dmit.io/aff.php?aff=19727) 查看具体套餐。搬瓦工最便宜的是 **49USD/年**，可以直接移步 [搬瓦工服务器入口](https://bwh81.net/aff.php?aff=79811) 按需挑选。
+DMIT 最便宜的是 **10USD/月**，需要的话可以通过 [低价DMIT服务器入口](https://www.dmit.io/aff.php?aff=19727) 查看具体套餐。搬瓦工最便宜的是 **52USD/半年**，可以直接移步 [搬瓦工服务器入口](https://bwh81.net/aff.php?aff=79811) 按需挑选。
 
 ## 二、网速对比
 
